@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistenza — Lo stagista di Babbo Natale</title>
+  <meta name="description" content="Aiuto e feedback per Lo stagista di Babbo Natale, un gioco per iPhone in cui fai cadere i regali la vigilia di Natale. Risposte alle domande frequenti e un modulo per inviare il tuo feedback.">
+  <link rel="alternate" hreflang="x-default" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="en" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zhwk022.github.io/santaintern-support/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://zhwk022.github.io/santaintern-support/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://zhwk022.github.io/santaintern-support/ja/">
+  <link rel="alternate" hreflang="ko" href="https://zhwk022.github.io/santaintern-support/ko/">
+  <link rel="alternate" hreflang="de" href="https://zhwk022.github.io/santaintern-support/de/">
+  <link rel="alternate" hreflang="fr" href="https://zhwk022.github.io/santaintern-support/fr/">
+  <link rel="alternate" hreflang="es" href="https://zhwk022.github.io/santaintern-support/es/">
+  <link rel="alternate" hreflang="it" href="https://zhwk022.github.io/santaintern-support/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://zhwk022.github.io/santaintern-support/pt-BR/">
+  <link rel="alternate" hreflang="ru" href="https://zhwk022.github.io/santaintern-support/ru/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1d3a;
+      --card: rgba(16, 38, 77, 0.86);
+      --card-border: rgba(159, 181, 214, 0.18);
+      --text: #f4f7fb;
+      --muted: #b4c1d6;
+      --accent: #f5c242;
+      --accent-ink: #0b1d3a;
+      --accent-2: #ff6b81;
+      --field: rgba(11, 29, 58, 0.7);
+      --shadow: 0 24px 80px rgba(3, 8, 26, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(245, 194, 66, 0.14), transparent 32%),
+        radial-gradient(circle at top right, rgba(215, 38, 61, 0.12), transparent 30%),
+        linear-gradient(180deg, #0b1d3a 0%, #10264d 100%);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .wrap {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      margin-bottom: 20px;
+      padding: 28px;
+      background: linear-gradient(135deg, rgba(245, 194, 66, 0.14), rgba(215, 38, 61, 0.08));
+      border-radius: 24px;
+      border: 1px solid rgba(245, 194, 66, 0.22);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(245, 194, 66, 0.16);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      color: var(--text);
+      margin: 0 0 14px;
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin-top: 16px;
+      font-size: clamp(32px, 5vw, 48px);
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 22px;
+    }
+
+    h3 {
+      margin-top: 22px;
+      font-size: 18px;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin: 12px 0;
+    }
+
+    li + li {
+      margin-top: 4px;
+    }
+
+    p.hero-lead {
+      color: var(--text);
+    }
+
+    .meta {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    code {
+      padding: 2px 6px;
+      border-radius: 8px;
+      background: rgba(148, 178, 214, 0.12);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.95em;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible {
+      outline: 2px solid var(--accent-2);
+      outline-offset: 2px;
+    }
+
+    /* The feedback form */
+    form {
+      margin-top: 6px;
+    }
+
+    .field {
+      margin-top: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    select, textarea, input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--card-border);
+      background: var(--field);
+      color: var(--text);
+      font: inherit;
+      font-size: 16px;
+    }
+
+    select {
+      appearance: none;
+      background-image: linear-gradient(45deg, transparent 50%, var(--accent) 50%), linear-gradient(135deg, var(--accent) 50%, transparent 50%);
+      background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%;
+      background-size: 6px 6px;
+      background-repeat: no-repeat;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    textarea::placeholder, input::placeholder {
+      color: rgba(180, 193, 214, 0.6);
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 26px;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .primary:active {
+      transform: scale(0.98);
+    }
+
+    .ghost {
+      background: rgba(148, 178, 214, 0.12);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .status {
+      min-height: 24px;
+      margin-top: 14px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .status strong {
+      color: var(--text);
+    }
+
+    .hint {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    /* Quick answers */
+    details {
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      margin-top: 10px;
+      background: rgba(11, 29, 58, 0.45);
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 16px;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before {
+      content: "+";
+      display: inline-block;
+      width: 22px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    details[open] summary::before {
+      content: "–";
+    }
+
+    details p {
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100% - 20px, 920px);
+        padding: 20px 0 40px;
+      }
+
+      .card, .hero {
+        padding: 22px;
+      }
+    }
+
+    /* The other languages this page comes in */
+    .langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+    }
+
+    .langs a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .langs a:hover {
+      color: var(--accent);
+    }
+
+    .langs [aria-current="true"] {
+      color: var(--text);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <header class="hero">
+        <span class="eyebrow">Assistenza</span>
+        <h1>Lo stagista di Babbo Natale</h1>
+        <nav class="meta langs" aria-label="Lingue">
+        <a href="https://zhwk022.github.io/santaintern-support/" lang="en" hreflang="en">English</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ja/" lang="ja" hreflang="ja">日本語</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ko/" lang="ko" hreflang="ko">한국어</a>
+        <a href="https://zhwk022.github.io/santaintern-support/de/" lang="de" hreflang="de">Deutsch</a>
+        <a href="https://zhwk022.github.io/santaintern-support/fr/" lang="fr" hreflang="fr">Français</a>
+        <a href="https://zhwk022.github.io/santaintern-support/es/" lang="es" hreflang="es">Español</a>
+        <a href="https://zhwk022.github.io/santaintern-support/it/" lang="it" hreflang="it" aria-current="true">Italiano</a>
+        <a href="https://zhwk022.github.io/santaintern-support/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ru/" lang="ru" hreflang="ru">Русский</a>
+        </nav>
+        <p class="hero-lead">Bloccato sopra un tetto, hai trovato un bug o hai un'idea? Sei nel posto giusto.</p>
+        <p class="meta">Invia il tuo feedback con il modulo qui sotto, oppure scrivici direttamente a <code>zhwk022@126.com</code>. Di solito rispondiamo entro pochi giorni.</p>
+      </header>
+
+      <h2 id="feedback">Invia feedback</h2>
+      <p>Dicci cosa ne pensi. Toccare <strong>Invia</strong> apre l'app Mail con tutto già compilato: nulla viene inviato finché non tocchi invia lì.</p>
+
+      <form id="feedback-form" novalidate>
+        <div class="field">
+          <label for="topic">Di cosa si tratta?</label>
+          <select id="topic" name="topic">
+            <option value="Suggerimento">Suggerimento</option>
+            <option value="Segnalazione di bug">Segnalazione di bug</option>
+            <option value="Domanda">Domanda</option>
+            <option value="Altro">Altro</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Il tuo messaggio</label>
+          <textarea id="message" name="message" required placeholder="Per le segnalazioni di bug, aiuta sapere quale notte stavi volando e cosa è successo."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="contact">E-mail (facoltativa, solo se vuoi una risposta)</label>
+          <input id="contact" name="contact" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label for="device">Dispositivo e versione di iOS (facoltativo)</label>
+          <input id="device" name="device" type="text" placeholder="iPhone 15, iOS 18.1">
+        </div>
+
+        <div class="field row">
+          <button class="primary" type="submit">Invia</button>
+          <button class="ghost" type="button" id="copy-email">Copia indirizzo e-mail</button>
+        </div>
+
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <p class="hint">Non includere password né altre informazioni personali. Come trattiamo i dati è spiegato nella nostra <a href="https://zhwk022.github.io/santaintern-privacy/it/">informativa sulla privacy</a>.</p>
+      </form>
+
+      <h2 id="faq">Risposte rapide</h2>
+
+      <details>
+        <summary>Come si gioca?</summary>
+        <p>Premi in un punto qualsiasi dello schermo e trascina di lato per guidare la slitta. Lascia, e un regalo cade. Il cerchio tratteggiato sotto la slitta mostra esattamente dove atterrerà un regalo lasciato adesso: fallo passare sopra un camino mentre ti passa sotto. Trova ogni camino prima dell'alba. Tre reclami e la notte è finita.</p>
+      </details>
+      <details>
+        <summary>Un gatto o un gabbiano si è preso il mio regalo</summary>
+        <p>Quei camini sono trappole. Un camino con dentro un gatto ladro, o un lucernario con un gabbiano di guardia, si prende ogni regalo che vi cade sopra e presenta un reclamo. Giragli intorno. I camini d'oro sono l'opposto: non sono mai obbligatori, e un regalo in uno di loro vale il triplo.</p>
+      </details>
+      <details>
+        <summary>Perché i miei regali vanno di lato?</summary>
+        <p>Per il vento. Ogni livello di vento porta un po' da una parte il regalo che cade, e il cerchio scorre sottovento per mostrarti dove. Un regalo mantiene il vento nel momento in cui è stato lasciato, anche se il vento cambia mentre cade. Le chiatte continuano a muoversi mentre il regalo cade: mira davanti a loro.</p>
+      </details>
+      <details>
+        <summary>Cosa significano le stelle?</summary>
+        <p>Una stella per aver finito la notte. Due per averla finita con al massimo un reclamo e almeno l'80 % dei camini trovati. Tre per nessun reclamo e almeno il 95 % trovato.</p>
+      </details>
+      <details>
+        <summary>Come sblocco la notte successiva?</summary>
+        <p>Supera la notte precedente: basta una stella. Niente aspetta il calendario: una volta aperta, una notte si può volare qualsiasi giorno dell'anno, a luglio come a dicembre.</p>
+      </details>
+      <details>
+        <summary>Perché il percorso inizia dalle città vicine a me?</summary>
+        <p>Le 47 notti passano da 45 capitali e città famose: prima quelle del tuo Paese, poi le altre dalla più vicina, così il giro comincia nella tua parte del mondo e finisce al Polo Nord. L'app capisce da dove partire dal fuso orario e dalla regione impostati sul tuo iPhone; non chiede mai la tua posizione e non la legge mai. L'ordine viene scelto una volta sola, al primo avvio dell'app, e resta poi sempre lo stesso.</p>
+      </details>
+      <details>
+        <summary>Quando cambia il Turno giornaliero?</summary>
+        <p>A mezzanotte UTC, per tutti nello stesso momento: l'una di notte a Roma in orario invernale. Quel giorno tutti volano sullo stesso percorso. La tua serie cresce di uno per ogni giorno in cui lo voli, purché tu abbia volato il giorno prima; salti un giorno e ricomincia da capo. Volare di nuovo lo stesso giorno può solo migliorare il tuo punteggio.</p>
+      </details>
+      <details>
+        <summary>Cosa sono gli Straordinari?</summary>
+        <p>Stavolta niente alba. Il percorso continua ad arrivare, più veloce e più stretto, finché i reclami non si esauriscono. I tuoi voli migliori vengono conservati in una top dieci sul tuo telefono.</p>
+      </details>
+      <details>
+        <summary>Il gioco è davvero gratis?</summary>
+        <p>Sì. Niente pubblicità, niente acquisti in-app, niente abbonamenti, nessun account. Tutte le 47 notti, il Turno giornaliero e gli Straordinari sono inclusi, e nulla è chiuso dietro un acquisto o un timer.</p>
+      </details>
+      <details>
+        <summary>Non c'è suono</summary>
+        <p>Il gioco tace quando l'interruttore suoneria/silenzioso del tuo iPhone è su silenzioso; altrimenti suona insieme alla tua musica. Sposta l'interruttore, oppure controlla che <strong>Effetti sonori</strong> e <strong>Musica</strong> siano attivi nelle impostazioni del gioco.</p>
+      </details>
+      <details>
+        <summary>Perché non c'è una classifica online?</summary>
+        <p>Lo stagista di Babbo Natale non usa Game Center e non si collega mai a internet, quindi non c'è nulla da confrontare online. La top dieci degli Straordinari vive sul tuo dispositivo.</p>
+      </details>
+      <details>
+        <summary>Dov'è salvata la mia progressione? Posso portarla su un telefono nuovo?</summary>
+        <p>La progressione è salvata solo sul tuo dispositivo: non c'è nessun account. È inclusa nei backup che fai con i servizi di Apple e passa su un telefono nuovo con un backup del dispositivo o un trasferimento diretto. Eliminare l'app senza backup la cancella, e <strong>Ricomincia da capo</strong> nelle impostazioni la cancella senza disinstallare.</p>
+      </details>
+
+      <h2>Altri modi per raggiungerci</h2>
+      <ul>
+        <li>E-mail: <a href="mailto:zhwk022@126.com?subject=Santa's%20Intern%20feedback">zhwk022@126.com</a></li>
+        <li>Preferisci GitHub? <a href="https://github.com/zhwk022/santaintern-support/issues/new?template=feedback.yml">Apri una segnalazione di feedback</a> (serve un account GitHub).</li>
+        <li>Informativa sulla privacy: <a href="https://zhwk022.github.io/santaintern-privacy/it/">https://zhwk022.github.io/santaintern-privacy/it/</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <script>
+    // One script for every language: its words come from STRINGS, put there by
+    // scripts/build_sites.py from the language's list.
+    var STRINGS = {"email": "zhwk022@126.com", "lang": "it", "write_first": "<strong>Scrivi prima un messaggio<\/strong>, poi tocca di nuovo Invia.", "topic_line": "Argomento: ", "device_line": "Dispositivo: ", "reply_line": "Rispondi a: ", "sent_from": "Inviato dalla pagina di assistenza di Lo stagista di Babbo Natale", "subject": "Lo stagista di Babbo Natale — feedback — ", "mail_opened": "La tua app Mail dovrebbe aprirsi con il messaggio pronto. Se non lo ha fatto, scrivi a <strong>zhwk022@126.com<\/strong>: il tuo messaggio è ancora nel modulo.", "copied": "<strong>zhwk022@126.com<\/strong> copiato negli appunti.", "copy_failed": "Il tuo browser non è riuscito a copiare automaticamente: l'indirizzo è <strong>zhwk022@126.com<\/strong>."};
+
+    (function () {
+      var EMAIL = STRINGS.email;
+      var form = document.getElementById("feedback-form");
+      var status = document.getElementById("status");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var message = document.getElementById("message").value.trim();
+        if (!message) {
+          document.getElementById("message").focus();
+          status.innerHTML = STRINGS.write_first;
+          return;
+        }
+        var topic = document.getElementById("topic").value;
+        var contact = document.getElementById("contact").value.trim();
+        var device = document.getElementById("device").value.trim();
+
+        var lines = [message, "", "—", STRINGS.topic_line + topic];
+        if (device) lines.push(STRINGS.device_line + device);
+        if (contact) lines.push(STRINGS.reply_line + contact);
+        lines.push(STRINGS.sent_from + " (" + STRINGS.lang + ")");
+
+        var href = "mailto:" + EMAIL +
+          "?subject=" + encodeURIComponent(STRINGS.subject + topic) +
+          "&body=" + encodeURIComponent(lines.join("\n"));
+
+        status.innerHTML = STRINGS.mail_opened;
+        window.location.href = href;
+      });
+
+      // Copy the address: fall back to the old copy command if the clipboard
+      // API is refused, and to showing the address if that fails too — the
+      // button must never do nothing.
+      document.getElementById("copy-email").addEventListener("click", function () {
+        var copied = function () {
+          status.innerHTML = STRINGS.copied;
+        };
+        var legacyCopy = function () {
+          var helper = document.createElement("textarea");
+          helper.value = EMAIL;
+          helper.setAttribute("readonly", "");
+          helper.style.position = "fixed";
+          helper.style.opacity = "0";
+          document.body.appendChild(helper);
+          helper.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(helper);
+          status.innerHTML = ok ? STRINGS.copied : STRINGS.copy_failed;
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(copied, legacyCopy);
+        } else {
+          legacyCopy();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
