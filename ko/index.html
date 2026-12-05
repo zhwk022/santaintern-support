@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>산타의 인턴 지원</title>
+  <meta name="description" content="크리스마스 이브 선물 투하 iPhone 게임 &#x27;산타의 인턴&#x27;의 도움말과 피드백 페이지. 자주 묻는 질문의 답과 피드백을 보내는 양식이 있습니다.">
+  <link rel="alternate" hreflang="x-default" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="en" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zhwk022.github.io/santaintern-support/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://zhwk022.github.io/santaintern-support/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://zhwk022.github.io/santaintern-support/ja/">
+  <link rel="alternate" hreflang="ko" href="https://zhwk022.github.io/santaintern-support/ko/">
+  <link rel="alternate" hreflang="de" href="https://zhwk022.github.io/santaintern-support/de/">
+  <link rel="alternate" hreflang="fr" href="https://zhwk022.github.io/santaintern-support/fr/">
+  <link rel="alternate" hreflang="es" href="https://zhwk022.github.io/santaintern-support/es/">
+  <link rel="alternate" hreflang="it" href="https://zhwk022.github.io/santaintern-support/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://zhwk022.github.io/santaintern-support/pt-BR/">
+  <link rel="alternate" hreflang="ru" href="https://zhwk022.github.io/santaintern-support/ru/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1d3a;
+      --card: rgba(16, 38, 77, 0.86);
+      --card-border: rgba(159, 181, 214, 0.18);
+      --text: #f4f7fb;
+      --muted: #b4c1d6;
+      --accent: #f5c242;
+      --accent-ink: #0b1d3a;
+      --accent-2: #ff6b81;
+      --field: rgba(11, 29, 58, 0.7);
+      --shadow: 0 24px 80px rgba(3, 8, 26, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(245, 194, 66, 0.14), transparent 32%),
+        radial-gradient(circle at top right, rgba(215, 38, 61, 0.12), transparent 30%),
+        linear-gradient(180deg, #0b1d3a 0%, #10264d 100%);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .wrap {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      margin-bottom: 20px;
+      padding: 28px;
+      background: linear-gradient(135deg, rgba(245, 194, 66, 0.14), rgba(215, 38, 61, 0.08));
+      border-radius: 24px;
+      border: 1px solid rgba(245, 194, 66, 0.22);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(245, 194, 66, 0.16);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      color: var(--text);
+      margin: 0 0 14px;
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin-top: 16px;
+      font-size: clamp(32px, 5vw, 48px);
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 22px;
+    }
+
+    h3 {
+      margin-top: 22px;
+      font-size: 18px;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin: 12px 0;
+    }
+
+    li + li {
+      margin-top: 4px;
+    }
+
+    p.hero-lead {
+      color: var(--text);
+    }
+
+    .meta {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    code {
+      padding: 2px 6px;
+      border-radius: 8px;
+      background: rgba(148, 178, 214, 0.12);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.95em;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible {
+      outline: 2px solid var(--accent-2);
+      outline-offset: 2px;
+    }
+
+    /* The feedback form */
+    form {
+      margin-top: 6px;
+    }
+
+    .field {
+      margin-top: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    select, textarea, input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--card-border);
+      background: var(--field);
+      color: var(--text);
+      font: inherit;
+      font-size: 16px;
+    }
+
+    select {
+      appearance: none;
+      background-image: linear-gradient(45deg, transparent 50%, var(--accent) 50%), linear-gradient(135deg, var(--accent) 50%, transparent 50%);
+      background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%;
+      background-size: 6px 6px;
+      background-repeat: no-repeat;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    textarea::placeholder, input::placeholder {
+      color: rgba(180, 193, 214, 0.6);
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 26px;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .primary:active {
+      transform: scale(0.98);
+    }
+
+    .ghost {
+      background: rgba(148, 178, 214, 0.12);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .status {
+      min-height: 24px;
+      margin-top: 14px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .status strong {
+      color: var(--text);
+    }
+
+    .hint {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    /* Quick answers */
+    details {
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      margin-top: 10px;
+      background: rgba(11, 29, 58, 0.45);
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 16px;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before {
+      content: "+";
+      display: inline-block;
+      width: 22px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    details[open] summary::before {
+      content: "–";
+    }
+
+    details p {
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100% - 20px, 920px);
+        padding: 20px 0 40px;
+      }
+
+      .card, .hero {
+        padding: 22px;
+      }
+    }
+
+    /* The other languages this page comes in */
+    .langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+    }
+
+    .langs a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .langs a:hover {
+      color: var(--accent);
+    }
+
+    .langs [aria-current="true"] {
+      color: var(--text);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <header class="hero">
+        <span class="eyebrow">지원</span>
+        <h1>산타의 인턴</h1>
+        <nav class="meta langs" aria-label="언어">
+        <a href="https://zhwk022.github.io/santaintern-support/" lang="en" hreflang="en">English</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ja/" lang="ja" hreflang="ja">日本語</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ko/" lang="ko" hreflang="ko" aria-current="true">한국어</a>
+        <a href="https://zhwk022.github.io/santaintern-support/de/" lang="de" hreflang="de">Deutsch</a>
+        <a href="https://zhwk022.github.io/santaintern-support/fr/" lang="fr" hreflang="fr">Français</a>
+        <a href="https://zhwk022.github.io/santaintern-support/es/" lang="es" hreflang="es">Español</a>
+        <a href="https://zhwk022.github.io/santaintern-support/it/" lang="it" hreflang="it">Italiano</a>
+        <a href="https://zhwk022.github.io/santaintern-support/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ru/" lang="ru" hreflang="ru">Русский</a>
+        </nav>
+        <p class="hero-lead">옥상 위에서 막혔나요? 버그를 찾았나요? 아이디어가 있나요? 잘 오셨습니다.</p>
+        <p class="meta">아래 양식으로 피드백을 보내거나 <code>zhwk022@126.com</code>으로 바로 이메일을 보내 주세요. 보통 며칠 안에 답합니다.</p>
+      </header>
+
+      <h2 id="feedback">피드백 보내기</h2>
+      <p>생각을 들려 주세요. <strong>보내기</strong>를 누르면 메일 앱이 열리고 내용이 모두 채워집니다. 거기서 보내기를 누르기 전까지는 아무것도 전송되지 않습니다.</p>
+
+      <form id="feedback-form" novalidate>
+        <div class="field">
+          <label for="topic">무엇에 관한 건가요?</label>
+          <select id="topic" name="topic">
+            <option value="제안">제안</option>
+            <option value="버그 신고">버그 신고</option>
+            <option value="질문">질문</option>
+            <option value="기타">기타</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" required placeholder="버그 신고라면 어느 밤을 날고 있었는지, 무슨 일이 있었는지 알려 주시면 도움이 됩니다."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="contact">이메일(선택 — 답장을 원할 때만)</label>
+          <input id="contact" name="contact" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label for="device">기기와 iOS 버전(선택)</label>
+          <input id="device" name="device" type="text" placeholder="iPhone 15, iOS 18.1">
+        </div>
+
+        <div class="field row">
+          <button class="primary" type="submit">보내기</button>
+          <button class="ghost" type="button" id="copy-email">이메일 주소 복사</button>
+        </div>
+
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <p class="hint">비밀번호나 다른 개인정보는 적지 말아 주세요. 데이터를 어떻게 다루는지는 <a href="https://zhwk022.github.io/santaintern-privacy/ko/">개인정보 처리방침</a>에 있습니다.</p>
+      </form>
+
+      <h2 id="faq">빠른 답변</h2>
+
+      <details>
+        <summary>어떻게 플레이하나요?</summary>
+        <p>화면 아무 곳이나 누른 채 좌우로 드래그하면 썰매가 방향을 바꿉니다. 손을 떼면 선물이 떨어집니다. 썰매 아래의 점선 원은 지금 손을 떼면 선물이 정확히 어디에 떨어질지 보여 줍니다. 굴뚝이 아래로 지나갈 때 원을 그 위에 맞추세요. 새벽이 오기 전에 모든 굴뚝을 찾아야 합니다. 불만이 세 번 쌓이면 그날 밤은 끝납니다.</p>
+      </details>
+      <details>
+        <summary>고양이나 갈매기가 선물을 가져갔어요</summary>
+        <p>그런 굴뚝은 함정입니다. 고양이 도둑이 있는 굴뚝이나 갈매기가 지키는 채창에 선물을 떨어뜨리면 선물을 가져가고 불만이 한 번 기록됩니다. 피해서 날아 보세요. 금색 굴뚝은 반대입니다. 반드시 넣을 필요는 없고, 넣으면 세 배의 점수를 줍니다.</p>
+      </details>
+      <details>
+        <summary>선물이 옆으로 흘러가는 이유는?</summary>
+        <p>바람 때문입니다. 바람 단계마다 떨어지는 선물이 조금씩 옆으로 밀리고, 원이 바람 방향으로 밀려서 어디에 떨어질지 보여 줍니다. 선물은 손을 뗀 순간의 바람을 기억하므로, 떨어지는 동안 바람이 바뀌어도 영향을 받지 않습니다. 바지선은 선물이 떨어지는 동안에도 계속 흔들리므로 앞쪽을 조준하세요.</p>
+      </details>
+      <details>
+        <summary>별은 무슨 뜻인가요?</summary>
+        <p>그날 밤을 끝내면 별 하나. 불만이 한 번 이하이고 굴뚝의 80% 이상을 찾으면 두 개. 불만이 없고 95% 이상 찾으면 세 개입니다.</p>
+      </details>
+      <details>
+        <summary>다음 밤은 어떻게 열리나요?</summary>
+        <p>전 날 밤을 통과하면 됩니다. 별 하나면 충분합니다. 달력을 기다릴 필요는 없습니다. 한 번 열린 밤은 12월은 물론 7월에도, 일 년 중 어느 날이든 날 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>왜 노선이 내 근처 도시에서 시작하나요?</summary>
+        <p>47개 밤은 45개의 수도와 유명한 도시를 지납니다. 먼저 여러분 나라의 도시, 그다음 가까운 순서이므로, 여행은 여러분이 사는 지역에서 시작해 북극에서 끝납니다. 앱은 iPhone에 설정된 시간대와 지역으로 어디서 시작할지 정합니다. 위치를 요청하거나 읽는 일은 결코 없습니다. 순서는 앱을 처음 실행할 때 한 번 정해지고 그다음에는 변하지 않습니다.</p>
+      </details>
+      <details>
+        <summary>데일리 근무는 언제 바뀌나요?</summary>
+        <p>UTC 자정, 전 세계가 같은 순간에 바뀝니다. 한국 시간으로는 오전 9시입니다. 그날은 모두가 같은 노선을 납니다. 전 날에 날았다면 연속 기록이 하루마다 하나씩 늘고, 하루를 빠지면 처음부터 다시 시작합니다. 같은 날 다시 날아도 점수를 올리기만 할 뿐입니다.</p>
+      </details>
+      <details>
+        <summary>야근이란 무엇인가요?</summary>
+        <p>이번에는 새벽이 없습니다. 노선은 계속 이어지고 점점 빨라지고 좁아지다가, 불만이 다 찰 때까지 계속됩니다. 최고 기록은 휴대폰의 상위 10개 기록에 남습니다.</p>
+      </details>
+      <details>
+        <summary>정말 무료인가요?</summary>
+        <p>네. 광고 없음, 앱 내 구매 없음, 구독 없음, 계정 없음. 47개 밤과 데일리 근무, 야근이 모두 포함되며, 구매나 타이머 뒤에 잠긴 것은 없습니다.</p>
+      </details>
+      <details>
+        <summary>소리가 나지 않아요</summary>
+        <p>iPhone의 벨/무음 스위치가 무음이면 게임도 소리를 내지 않고, 그렇지 않으면 들고 있는 음악과 함께 재생됩니다. 스위치를 바꾸거나, 게임 설정에서 <strong>효과음</strong>과 <strong>음악</strong>이 켜져 있는지 확인하세요.</p>
+      </details>
+      <details>
+        <summary>왜 온라인 순위표가 없나요?</summary>
+        <p>'산타의 인턴'은 Game Center를 사용하지 않고 인터넷에도 연결하지 않으므로, 온라인으로 비교할 것이 없습니다. 야근 상위 10개 기록은 기기에 저장됩니다.</p>
+      </details>
+      <details>
+        <summary>진행 상황은 어디에 저장되나요? 새 휴대폰으로 옮길 수 있나요?</summary>
+        <p>진행 상황은 기기에만 저장됩니다. 계정은 없습니다. Apple 서비스로 만드는 백업에 포함되며, 기기 백업이나 직접 전송으로 새 휴대폰에 옮길 수 있습니다. 백업 없이 앱을 삭제하면 사라지고, 설정의 <strong>처음부터 다시</strong>는 삭제하지 않고 지웁니다.</p>
+      </details>
+
+      <h2>다른 연락 방법</h2>
+      <ul>
+        <li>이메일: <a href="mailto:zhwk022@126.com?subject=Santa's%20Intern%20feedback">zhwk022@126.com</a></li>
+        <li>GitHub가 편하신가요? <a href="https://github.com/zhwk022/santaintern-support/issues/new?template=feedback.yml">피드백 이슈를 열어 주세요</a>(GitHub 계정 필요).</li>
+        <li>개인정보 처리방침: <a href="https://zhwk022.github.io/santaintern-privacy/ko/">https://zhwk022.github.io/santaintern-privacy/ko/</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <script>
+    // One script for every language: its words come from STRINGS, put there by
+    // scripts/build_sites.py from the language's list.
+    var STRINGS = {"email": "zhwk022@126.com", "lang": "ko", "write_first": "<strong>먼저 메시지를 입력하세요<\/strong>. 그다음 보내기를 다시 눌러 주세요.", "topic_line": "유형: ", "device_line": "기기: ", "reply_line": "답장 받을 주소: ", "sent_from": "산타의 인턴 지원 페이지에서 보냄", "subject": "산타의 인턴 피드백 — ", "mail_opened": "메일 앱이 열려 메시지가 준비되어 있을 것입니다. 열리지 않았다면 <strong>zhwk022@126.com<\/strong>으로 보내 주세요. 메시지는 양식에 그대로 있습니다.", "copied": "<strong>zhwk022@126.com<\/strong>을 클립보드에 복사했습니다.", "copy_failed": "브라우저에서 자동으로 복사하지 못했습니다. 주소는 <strong>zhwk022@126.com<\/strong>입니다."};
+
+    (function () {
+      var EMAIL = STRINGS.email;
+      var form = document.getElementById("feedback-form");
+      var status = document.getElementById("status");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var message = document.getElementById("message").value.trim();
+        if (!message) {
+          document.getElementById("message").focus();
+          status.innerHTML = STRINGS.write_first;
+          return;
+        }
+        var topic = document.getElementById("topic").value;
+        var contact = document.getElementById("contact").value.trim();
+        var device = document.getElementById("device").value.trim();
+
+        var lines = [message, "", "—", STRINGS.topic_line + topic];
+        if (device) lines.push(STRINGS.device_line + device);
+        if (contact) lines.push(STRINGS.reply_line + contact);
+        lines.push(STRINGS.sent_from + " (" + STRINGS.lang + ")");
+
+        var href = "mailto:" + EMAIL +
+          "?subject=" + encodeURIComponent(STRINGS.subject + topic) +
+          "&body=" + encodeURIComponent(lines.join("\n"));
+
+        status.innerHTML = STRINGS.mail_opened;
+        window.location.href = href;
+      });
+
+      // Copy the address: fall back to the old copy command if the clipboard
+      // API is refused, and to showing the address if that fails too — the
+      // button must never do nothing.
+      document.getElementById("copy-email").addEventListener("click", function () {
+        var copied = function () {
+          status.innerHTML = STRINGS.copied;
+        };
+        var legacyCopy = function () {
+          var helper = document.createElement("textarea");
+          helper.value = EMAIL;
+          helper.setAttribute("readonly", "");
+          helper.style.position = "fixed";
+          helper.style.opacity = "0";
+          document.body.appendChild(helper);
+          helper.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(helper);
+          status.innerHTML = ok ? STRINGS.copied : STRINGS.copy_failed;
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(copied, legacyCopy);
+        } else {
+          legacyCopy();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
