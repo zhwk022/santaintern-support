@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>實習聖誕老人 支援與意見回饋</title>
+  <meta name="description" content="《實習聖誕老人》的支援與意見回饋頁：常見問題解答和意見回饋表單。這是一款聖誕夜從雪橇上投禮物的 iPhone 遊戲。">
+  <link rel="alternate" hreflang="x-default" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="en" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zhwk022.github.io/santaintern-support/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://zhwk022.github.io/santaintern-support/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://zhwk022.github.io/santaintern-support/ja/">
+  <link rel="alternate" hreflang="ko" href="https://zhwk022.github.io/santaintern-support/ko/">
+  <link rel="alternate" hreflang="de" href="https://zhwk022.github.io/santaintern-support/de/">
+  <link rel="alternate" hreflang="fr" href="https://zhwk022.github.io/santaintern-support/fr/">
+  <link rel="alternate" hreflang="es" href="https://zhwk022.github.io/santaintern-support/es/">
+  <link rel="alternate" hreflang="it" href="https://zhwk022.github.io/santaintern-support/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://zhwk022.github.io/santaintern-support/pt-BR/">
+  <link rel="alternate" hreflang="ru" href="https://zhwk022.github.io/santaintern-support/ru/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1d3a;
+      --card: rgba(16, 38, 77, 0.86);
+      --card-border: rgba(159, 181, 214, 0.18);
+      --text: #f4f7fb;
+      --muted: #b4c1d6;
+      --accent: #f5c242;
+      --accent-ink: #0b1d3a;
+      --accent-2: #ff6b81;
+      --field: rgba(11, 29, 58, 0.7);
+      --shadow: 0 24px 80px rgba(3, 8, 26, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(245, 194, 66, 0.14), transparent 32%),
+        radial-gradient(circle at top right, rgba(215, 38, 61, 0.12), transparent 30%),
+        linear-gradient(180deg, #0b1d3a 0%, #10264d 100%);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .wrap {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      margin-bottom: 20px;
+      padding: 28px;
+      background: linear-gradient(135deg, rgba(245, 194, 66, 0.14), rgba(215, 38, 61, 0.08));
+      border-radius: 24px;
+      border: 1px solid rgba(245, 194, 66, 0.22);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(245, 194, 66, 0.16);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      color: var(--text);
+      margin: 0 0 14px;
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin-top: 16px;
+      font-size: clamp(32px, 5vw, 48px);
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 22px;
+    }
+
+    h3 {
+      margin-top: 22px;
+      font-size: 18px;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin: 12px 0;
+    }
+
+    li + li {
+      margin-top: 4px;
+    }
+
+    p.hero-lead {
+      color: var(--text);
+    }
+
+    .meta {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    code {
+      padding: 2px 6px;
+      border-radius: 8px;
+      background: rgba(148, 178, 214, 0.12);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.95em;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible {
+      outline: 2px solid var(--accent-2);
+      outline-offset: 2px;
+    }
+
+    /* The feedback form */
+    form {
+      margin-top: 6px;
+    }
+
+    .field {
+      margin-top: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    select, textarea, input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--card-border);
+      background: var(--field);
+      color: var(--text);
+      font: inherit;
+      font-size: 16px;
+    }
+
+    select {
+      appearance: none;
+      background-image: linear-gradient(45deg, transparent 50%, var(--accent) 50%), linear-gradient(135deg, var(--accent) 50%, transparent 50%);
+      background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%;
+      background-size: 6px 6px;
+      background-repeat: no-repeat;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    textarea::placeholder, input::placeholder {
+      color: rgba(180, 193, 214, 0.6);
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 26px;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .primary:active {
+      transform: scale(0.98);
+    }
+
+    .ghost {
+      background: rgba(148, 178, 214, 0.12);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .status {
+      min-height: 24px;
+      margin-top: 14px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .status strong {
+      color: var(--text);
+    }
+
+    .hint {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    /* Quick answers */
+    details {
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      margin-top: 10px;
+      background: rgba(11, 29, 58, 0.45);
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 16px;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before {
+      content: "+";
+      display: inline-block;
+      width: 22px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    details[open] summary::before {
+      content: "–";
+    }
+
+    details p {
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100% - 20px, 920px);
+        padding: 20px 0 40px;
+      }
+
+      .card, .hero {
+        padding: 22px;
+      }
+    }
+
+    /* The other languages this page comes in */
+    .langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+    }
+
+    .langs a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .langs a:hover {
+      color: var(--accent);
+    }
+
+    .langs [aria-current="true"] {
+      color: var(--text);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <header class="hero">
+        <span class="eyebrow">支援與意見回饋</span>
+        <h1>實習聖誕老人</h1>
+        <nav class="meta langs" aria-label="語言">
+        <a href="https://zhwk022.github.io/santaintern-support/" lang="en" hreflang="en">English</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ja/" lang="ja" hreflang="ja">日本語</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ko/" lang="ko" hreflang="ko">한국어</a>
+        <a href="https://zhwk022.github.io/santaintern-support/de/" lang="de" hreflang="de">Deutsch</a>
+        <a href="https://zhwk022.github.io/santaintern-support/fr/" lang="fr" hreflang="fr">Français</a>
+        <a href="https://zhwk022.github.io/santaintern-support/es/" lang="es" hreflang="es">Español</a>
+        <a href="https://zhwk022.github.io/santaintern-support/it/" lang="it" hreflang="it">Italiano</a>
+        <a href="https://zhwk022.github.io/santaintern-support/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ru/" lang="ru" hreflang="ru">Русский</a>
+        </nav>
+        <p class="hero-lead">卡在某片屋頂上空、發現了問題，還是有想法？你來對地方了。</p>
+        <p class="meta">用下面的表單傳送意見，或者直接寫信到 <code>zhwk022@126.com</code>。我們通常幾天內回覆。</p>
+      </header>
+
+      <h2 id="feedback">傳送意見回饋</h2>
+      <p>說說你的想法。點<strong>傳送</strong>會開啟你的郵件 App，內容都已填好——你在那裡點傳送之前，什麼都不會送出去。</p>
+
+      <form id="feedback-form" novalidate>
+        <div class="field">
+          <label for="topic">這是關於什麼的？</label>
+          <select id="topic" name="topic">
+            <option value="建議">建議</option>
+            <option value="問題回報">問題回報</option>
+            <option value="疑問">疑問</option>
+            <option value="其他">其他</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">你的訊息</label>
+          <textarea id="message" name="message" required placeholder="如果是回報問題，告訴我們你在飛哪一夜、發生了什麼，會很有幫助。"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="contact">電子郵件（選填——想收到回覆才需要）</label>
+          <input id="contact" name="contact" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label for="device">裝置和 iOS 版本（選填）</label>
+          <input id="device" name="device" type="text" placeholder="iPhone 15, iOS 18.1">
+        </div>
+
+        <div class="field row">
+          <button class="primary" type="submit">傳送</button>
+          <button class="ghost" type="button" id="copy-email">複製電子郵件地址</button>
+        </div>
+
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <p class="hint">請不要寫密碼或其他個人資訊。我們如何處理資料，見<a href="https://zhwk022.github.io/santaintern-privacy/zh-Hant/">隱私權政策</a>。</p>
+      </form>
+
+      <h2 id="faq">常見問題</h2>
+
+      <details>
+        <summary>怎麼玩？</summary>
+        <p>在螢幕上任意位置按住並左右拖曳來轉向雪橇。放開，禮物就落下去。雪橇下的虛線圓環如實標出此刻放開禮物的落點——煙囱從雪橇下方經過時，讓圓環套住它。黎明前找到每一根煙囱。三次客訴，這一夜就結束了。</p>
+      </details>
+      <details>
+        <summary>貓或海鷗叼走了我的禮物</summary>
+        <p>那些煙囱是陷阱。蹲著黑貓的煙囱、有海鷗看守的天窗，會把投進去的禮物叼走並記一次客訴。繞開它們。金煙囱正相反：從不強求，投進去一件值三倍分。</p>
+      </details>
+      <details>
+        <summary>禮物為什麼會往旁邊飄？</summary>
+        <p>風。風的每一級都會把下落的禮物往一側吹一點，圓環會順著風向偏移，告訴你落點。禮物記住的是放開那一刻的風，下落途中風變了也不受影響。禮物下落時駁船還在擺，所以要瞄在它前面。</p>
+      </details>
+      <details>
+        <summary>星星代表什麼？</summary>
+        <p>飛完這一夜得一顆星。客訴不超過一次且找到至少 80% 的煙囱得兩顆。零客訴且找到至少 95% 得三顆。</p>
+      </details>
+      <details>
+        <summary>怎麼解鎖下一夜？</summary>
+        <p>通過前一夜就行——一顆星就夠。沒有什麼要等日曆：一夜解鎖之後，一年裡哪天都能飛，七月和十二月一樣。</p>
+      </details>
+      <details>
+        <summary>為什麼航線從我附近的城市開始？</summary>
+        <p>47 夜會飛過 45 座各國首都和名城：先是你所在國家的城市，其餘按由近到遠排列，所以巡迴從你所在的世界一角開始，到北極結束。遊戲根據 iPhone 設定的時區和地區判斷從哪裡開始，不會要求你的位置，也不讀取位置。順序只在遊戲第一次執行時定一次，之後保持不變。</p>
+      </details>
+      <details>
+        <summary>每日輪班什麼時候換？</summary>
+        <p>UTC 零點，全世界同一時刻換——台灣時間早上 8 點。那一天所有人飛的是同一條航線。只要你前一天飛過，連續天數每天加一；斷一天就從頭再來。同一天重複飛只會提高你的成績。</p>
+      </details>
+      <details>
+        <summary>什麼是加班之夜？</summary>
+        <p>這次沒有黎明。航線不斷湧來，越來越快、越來越緊，直到客訴用完。你的最佳成績保存在手機上的前十名裡。</p>
+      </details>
+      <details>
+        <summary>遊戲真的免費嗎？</summary>
+        <p>是的。沒有廣告、內購、訂閱和帳號。47 夜、每日輪班和加班之夜全部包含，沒有任何東西鎖在付費或計時後面。</p>
+      </details>
+      <details>
+        <summary>沒有聲音</summary>
+        <p>iPhone 的響鈴/靜音切到靜音時遊戲會不出聲，否則它會和你自己的音樂一起播放。撥動靜音開關，或者在遊戲設定裡確認<strong>音效</strong>和<strong>音樂</strong>已開啟。</p>
+      </details>
+      <details>
+        <summary>為什麼沒有線上排行榜？</summary>
+        <p>《實習聖誕老人》不使用 Game Center，也從不連接網際網路，所以沒有可以線上比較的東西。加班之夜的前十名存在你的裝置上。</p>
+      </details>
+      <details>
+        <summary>進度存在哪裡？能換到新手機上嗎？</summary>
+        <p>進度只保存在你的裝置上——沒有帳號。它包含在你透過 Apple 服務做的備份裡，換新手機時隨裝置備份或直接轉移一起過去。沒有備份就移除 App 會遺失進度；設定裡的<strong>重頭開始</strong>不用移除就能清空。</p>
+      </details>
+
+      <h2>其他聯絡方式</h2>
+      <ul>
+        <li>電子郵件：<a href="mailto:zhwk022@126.com?subject=Santa's%20Intern%20feedback">zhwk022@126.com</a></li>
+        <li>更喜歡用 GitHub？<a href="https://github.com/zhwk022/santaintern-support/issues/new?template=feedback.yml">提出一則意見回饋 issue</a>（需要 GitHub 帳號）。</li>
+        <li>隱私權政策：<a href="https://zhwk022.github.io/santaintern-privacy/zh-Hant/">https://zhwk022.github.io/santaintern-privacy/zh-Hant/</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <script>
+    // One script for every language: its words come from STRINGS, put there by
+    // scripts/build_sites.py from the language's list.
+    var STRINGS = {"email": "zhwk022@126.com", "lang": "zh-Hant", "write_first": "<strong>請先寫點內容<\/strong>——再點一次傳送。", "topic_line": "類型：", "device_line": "裝置：", "reply_line": "回覆至：", "sent_from": "來自《實習聖誕老人》支援頁面", "subject": "實習聖誕老人 意見回饋 — ", "mail_opened": "你的郵件 App 應該已經開啟並填好了訊息。如果沒有，請寫信到 <strong>zhwk022@126.com<\/strong>——你的訊息還在表單裡。", "copied": "已把 <strong>zhwk022@126.com<\/strong> 複製到剪貫簿。", "copy_failed": "你的瀏覽器沒能自動複製——電子郵件地址是 <strong>zhwk022@126.com<\/strong>。"};
+
+    (function () {
+      var EMAIL = STRINGS.email;
+      var form = document.getElementById("feedback-form");
+      var status = document.getElementById("status");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var message = document.getElementById("message").value.trim();
+        if (!message) {
+          document.getElementById("message").focus();
+          status.innerHTML = STRINGS.write_first;
+          return;
+        }
+        var topic = document.getElementById("topic").value;
+        var contact = document.getElementById("contact").value.trim();
+        var device = document.getElementById("device").value.trim();
+
+        var lines = [message, "", "—", STRINGS.topic_line + topic];
+        if (device) lines.push(STRINGS.device_line + device);
+        if (contact) lines.push(STRINGS.reply_line + contact);
+        lines.push(STRINGS.sent_from + " (" + STRINGS.lang + ")");
+
+        var href = "mailto:" + EMAIL +
+          "?subject=" + encodeURIComponent(STRINGS.subject + topic) +
+          "&body=" + encodeURIComponent(lines.join("\n"));
+
+        status.innerHTML = STRINGS.mail_opened;
+        window.location.href = href;
+      });
+
+      // Copy the address: fall back to the old copy command if the clipboard
+      // API is refused, and to showing the address if that fails too — the
+      // button must never do nothing.
+      document.getElementById("copy-email").addEventListener("click", function () {
+        var copied = function () {
+          status.innerHTML = STRINGS.copied;
+        };
+        var legacyCopy = function () {
+          var helper = document.createElement("textarea");
+          helper.value = EMAIL;
+          helper.setAttribute("readonly", "");
+          helper.style.position = "fixed";
+          helper.style.opacity = "0";
+          document.body.appendChild(helper);
+          helper.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(helper);
+          status.innerHTML = ok ? STRINGS.copied : STRINGS.copy_failed;
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(copied, legacyCopy);
+        } else {
+          legacyCopy();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
