@@ -3,8 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Santa's Intern Support</title>
-  <meta name="description" content="Help and feedback for Santa's Intern, a Christmas Eve gift-drop game for iPhone. Answers to common questions and a form to send feedback.">
+  <title>Santa&#x27;s Intern Support</title>
+  <meta name="description" content="Help and feedback for Santa&#x27;s Intern, a Christmas Eve gift-drop game for iPhone. Answers to common questions and a form to send feedback.">
+  <link rel="alternate" hreflang="x-default" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="en" href="https://zhwk022.github.io/santaintern-support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zhwk022.github.io/santaintern-support/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://zhwk022.github.io/santaintern-support/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://zhwk022.github.io/santaintern-support/ja/">
+  <link rel="alternate" hreflang="ko" href="https://zhwk022.github.io/santaintern-support/ko/">
+  <link rel="alternate" hreflang="de" href="https://zhwk022.github.io/santaintern-support/de/">
+  <link rel="alternate" hreflang="fr" href="https://zhwk022.github.io/santaintern-support/fr/">
+  <link rel="alternate" hreflang="es" href="https://zhwk022.github.io/santaintern-support/es/">
+  <link rel="alternate" hreflang="it" href="https://zhwk022.github.io/santaintern-support/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://zhwk022.github.io/santaintern-support/pt-BR/">
+  <link rel="alternate" hreflang="ru" href="https://zhwk022.github.io/santaintern-support/ru/">
   <style>
     :root {
       color-scheme: dark;
@@ -277,6 +289,27 @@
         padding: 22px;
       }
     }
+
+    /* The other languages this page comes in */
+    .langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+    }
+
+    .langs a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .langs a:hover {
+      color: var(--accent);
+    }
+
+    .langs [aria-current="true"] {
+      color: var(--text);
+      font-weight: 700;
+    }
   </style>
 </head>
 <body>
@@ -284,8 +317,20 @@
     <article class="card">
       <header class="hero">
         <span class="eyebrow">Support</span>
-        <h1>Santa's Intern</h1>
-        <p class="meta"><a href="zh-Hans/" lang="zh-Hans">简体中文</a></p>
+        <h1>Santa&#x27;s Intern</h1>
+        <nav class="meta langs" aria-label="Languages">
+        <a href="https://zhwk022.github.io/santaintern-support/" lang="en" hreflang="en" aria-current="true">English</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ja/" lang="ja" hreflang="ja">日本語</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ko/" lang="ko" hreflang="ko">한국어</a>
+        <a href="https://zhwk022.github.io/santaintern-support/de/" lang="de" hreflang="de">Deutsch</a>
+        <a href="https://zhwk022.github.io/santaintern-support/fr/" lang="fr" hreflang="fr">Français</a>
+        <a href="https://zhwk022.github.io/santaintern-support/es/" lang="es" hreflang="es">Español</a>
+        <a href="https://zhwk022.github.io/santaintern-support/it/" lang="it" hreflang="it">Italiano</a>
+        <a href="https://zhwk022.github.io/santaintern-support/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+        <a href="https://zhwk022.github.io/santaintern-support/ru/" lang="ru" hreflang="ru">Русский</a>
+        </nav>
         <p class="hero-lead">Stuck over a rooftop, found a bug, or have an idea? You're in the right place.</p>
         <p class="meta">Send feedback with the form below, or email us directly at <code>zhwk022@126.com</code>. We usually reply within a few days.</p>
       </header>
@@ -310,7 +355,7 @@
         </div>
 
         <div class="field">
-          <label for="contact">Email (optional — only if you'd like a reply)</label>
+          <label for="contact">Email (optional — only if you&#x27;d like a reply)</label>
           <input id="contact" name="contact" type="email" autocomplete="email" placeholder="you@example.com">
         </div>
 
@@ -334,57 +379,46 @@
         <summary>How do I play?</summary>
         <p>Press anywhere on the screen and drag sideways to steer the sleigh. Let go, and a gift drops. The dashed ring under the sleigh shows exactly where a gift let go right now will land — guide that ring over a chimney as it passes beneath you. Find every chimney before dawn. Three complaints and the night is over.</p>
       </details>
-
       <details>
         <summary>A cat or a gull took my gift</summary>
         <p>Those chimneys are traps. A chimney with a cat burglar in it, or a skylight with a gull standing guard, takes any gift dropped on it and files a complaint. Steer around them. Gold chimneys are the opposite: they are never required, and a gift down one is worth triple.</p>
       </details>
-
       <details>
         <summary>Why do my gifts drift sideways?</summary>
         <p>Wind. Each level of wind carries a falling gift a little to one side, and the ring slides downwind to show you where. A gift keeps the wind it was let go in, even if the wind changes while it falls. Barges keep swaying while the gift is falling, so aim ahead of them.</p>
       </details>
-
       <details>
         <summary>What do the stars mean?</summary>
         <p>One star for finishing the night. Two for finishing with at most one complaint and at least 80% of the chimneys found. Three for no complaints and at least 95% found.</p>
       </details>
-
       <details>
         <summary>How do I unlock the next night?</summary>
         <p>Pass the night before it — one star is enough. Nothing waits for the calendar: once a night is open, you can fly it any day of the year, in July just as in December.</p>
       </details>
-
       <details>
         <summary>Why does the route start with the cities near me?</summary>
         <p>The 47 nights visit 45 capitals and famous cities: the ones in your own country first, then the rest nearest to you, so the tour begins in your own part of the world and ends at the North Pole. The app works out where to start from the time zone and region your iPhone is set to; it never asks for your location and never reads it. The order is chosen once, the first time the app runs, and stays the same after that.</p>
       </details>
-
       <details>
         <summary>When does the Daily Shift change?</summary>
         <p>At midnight UTC, for everyone at the same moment — 7 PM in New York and 4 PM in Los Angeles during winter time. Everyone flies the same route that day. Your streak grows by one for each day you fly it, as long as you flew the day before; miss a day and it starts again. Flying the same day again can only improve your score.</p>
       </details>
-
       <details>
         <summary>What is Overtime?</summary>
         <p>No dawn this time. The route keeps coming, faster and tighter, until the complaints run out. Your best flights are kept in a top ten on your phone.</p>
       </details>
-
       <details>
         <summary>Is the game really free?</summary>
         <p>Yes. No ads, no in-app purchases, no subscriptions, no account. All 47 nights, the Daily Shift and Overtime are included, and nothing is locked behind a purchase or a timer.</p>
       </details>
-
       <details>
         <summary>There is no sound</summary>
         <p>The game goes quiet when your iPhone's ring/silent switch is set to silent, and it plays alongside your own music otherwise. Flip the switch, or check that <strong>Sound effects</strong> and <strong>Music</strong> are on in the game's settings.</p>
       </details>
-
       <details>
         <summary>Why is there no online leaderboard?</summary>
         <p>Santa's Intern does not use Game Center and never connects to the internet, so there is nothing to compare online. The Overtime top ten lives on your device.</p>
       </details>
-
       <details>
         <summary>Where is my progress saved? Can I move it to a new phone?</summary>
         <p>Progress is saved on your device only — there is no account. It is included in the backups you make through Apple's services, and it moves to a new phone with a device backup or a direct transfer. Deleting the app without a backup erases it, and <strong>Start over</strong> in the settings erases it without uninstalling.</p>
@@ -394,45 +428,43 @@
       <ul>
         <li>Email: <a href="mailto:zhwk022@126.com?subject=Santa's%20Intern%20feedback">zhwk022@126.com</a></li>
         <li>Prefer GitHub? <a href="https://github.com/zhwk022/santaintern-support/issues/new?template=feedback.yml">Open a feedback issue</a> (needs a GitHub account).</li>
-        <li>Privacy policy: <a href="https://zhwk022.github.io/santaintern-privacy/">zhwk022.github.io/santaintern-privacy</a></li>
+        <li>Privacy policy: <a href="https://zhwk022.github.io/santaintern-privacy/">https://zhwk022.github.io/santaintern-privacy/</a></li>
       </ul>
     </article>
   </main>
 
   <script>
+    // One script for every language: its words come from STRINGS, put there by
+    // scripts/build_sites.py from the language's list.
+    var STRINGS = {"email": "zhwk022@126.com", "lang": "en", "write_first": "<strong>Write a message first<\/strong> — then tap Send again.", "topic_line": "Topic: ", "device_line": "Device: ", "reply_line": "Reply to: ", "sent_from": "Sent from the Santa's Intern support page", "subject": "Santa's Intern feedback — ", "mail_opened": "Your Mail app should open with your message ready. If it didn't, email <strong>zhwk022@126.com<\/strong> — your message is still in the form.", "copied": "Copied <strong>zhwk022@126.com<\/strong> to the clipboard.", "copy_failed": "Your browser couldn't copy automatically — the address is <strong>zhwk022@126.com<\/strong>."};
+
     (function () {
-      var EMAIL = "zhwk022@126.com";
+      var EMAIL = STRINGS.email;
       var form = document.getElementById("feedback-form");
       var status = document.getElementById("status");
-
-      function topicLabel() {
-        var el = document.getElementById("topic");
-        return el.options[el.selectedIndex].value;
-      }
 
       form.addEventListener("submit", function (event) {
         event.preventDefault();
         var message = document.getElementById("message").value.trim();
         if (!message) {
           document.getElementById("message").focus();
-          status.innerHTML = "<strong>Write a message first</strong> — then tap Send again.";
+          status.innerHTML = STRINGS.write_first;
           return;
         }
-        var topic = topicLabel();
+        var topic = document.getElementById("topic").value;
         var contact = document.getElementById("contact").value.trim();
         var device = document.getElementById("device").value.trim();
 
-        var lines = [message, "", "—", "Topic: " + topic];
-        if (device) lines.push("Device: " + device);
-        if (contact) lines.push("Reply to: " + contact);
-        lines.push("Sent from the Santa's Intern support page");
+        var lines = [message, "", "—", STRINGS.topic_line + topic];
+        if (device) lines.push(STRINGS.device_line + device);
+        if (contact) lines.push(STRINGS.reply_line + contact);
+        lines.push(STRINGS.sent_from + " (" + STRINGS.lang + ")");
 
-        var subject = "Santa's Intern feedback — " + topic;
         var href = "mailto:" + EMAIL +
-          "?subject=" + encodeURIComponent(subject) +
+          "?subject=" + encodeURIComponent(STRINGS.subject + topic) +
           "&body=" + encodeURIComponent(lines.join("\n"));
 
-        status.innerHTML = "Your Mail app should open with your message ready. If it didn't, email <strong>" + EMAIL + "</strong> — your message is still in the form.";
+        status.innerHTML = STRINGS.mail_opened;
         window.location.href = href;
       });
 
@@ -441,7 +473,7 @@
       // button must never do nothing.
       document.getElementById("copy-email").addEventListener("click", function () {
         var copied = function () {
-          status.innerHTML = "Copied <strong>" + EMAIL + "</strong> to the clipboard.";
+          status.innerHTML = STRINGS.copied;
         };
         var legacyCopy = function () {
           var helper = document.createElement("textarea");
@@ -454,9 +486,7 @@
           var ok = false;
           try { ok = document.execCommand("copy"); } catch (e) {}
           document.body.removeChild(helper);
-          status.innerHTML = ok
-            ? "Copied <strong>" + EMAIL + "</strong> to the clipboard."
-            : "Your browser couldn't copy automatically — the address is <strong>" + EMAIL + "</strong>.";
+          status.innerHTML = ok ? STRINGS.copied : STRINGS.copy_failed;
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(EMAIL).then(copied, legacyCopy);
